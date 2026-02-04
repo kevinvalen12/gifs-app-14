@@ -4,6 +4,7 @@
   "configurations": [
     {
       "name": "ng serve",
+      "name": "ng serve",
       "type": "pwa-chrome",
       "request": "launch",
       "preLaunchTask": "npm: start",
